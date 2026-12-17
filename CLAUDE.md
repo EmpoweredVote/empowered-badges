@@ -1,5 +1,7 @@
 # empowered-badges
 
+Load the ev-primer skill before writing code; use ev-designer for any UI work.
+
 Working notes for AI sessions and contributors.
 
 ## Render settings live in ev-infra
