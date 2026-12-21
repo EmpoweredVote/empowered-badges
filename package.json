@@ -16,12 +16,12 @@
     "@react-spring/web": "^10.0.1",
     "@tailwindcss/postcss": "^4.3.5",
     "autoprefixer": "^10.7.1",
-    "framer-motion": "^15.0.2",
+    "framer-motion": "^15.0.3",
     "lucide-react": "^1.94.0",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
@@ -29,7 +29,7 @@
     "@tailwindcss/forms": "^0.5.10",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^10.17.0",
@@ -38,6 +38,6 @@
     "globals": "^17.15.0",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.76.0",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   }
 }
